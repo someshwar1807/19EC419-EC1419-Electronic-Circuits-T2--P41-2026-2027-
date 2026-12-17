@@ -6,8 +6,8 @@
 <img width="635" height="122" alt="image" src="https://github.com/user-attachments/assets/f0c22cf2-9ee5-459a-91cb-8538411b8ffc" />
 
 
-## Kicad circuit diagram
-
 ## PCB 3D view
+<img width="915" height="1599" alt="image" src="https://github.com/user-attachments/assets/a287d83e-e807-4eed-9f16-5e4be05057d7" />
 
-## result
+
+
