@@ -11,10 +11,9 @@
 <img width="670" height="212" alt="image" src="https://github.com/user-attachments/assets/bc13bd31-7d40-4d98-93b6-75e3acce59f1" />
 
 
-## circuit diagram
-
-## graph
-
 ## calculation
+<img width="1600" height="1015" alt="image" src="https://github.com/user-attachments/assets/d3269a6f-1af6-4db9-913d-dcad0bc09a44" />
+
 
 ## result
+<img width="977" height="1600" alt="image" src="https://github.com/user-attachments/assets/a2ee857a-b9c0-45ef-98c8-89405e92f61c" />
