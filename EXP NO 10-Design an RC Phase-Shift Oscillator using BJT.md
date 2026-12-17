@@ -8,10 +8,10 @@
 <img width="540" height="138" alt="image" src="https://github.com/user-attachments/assets/37828781-c043-496d-9cbf-caafe7d24c44" />
 
 
-## tabulation
-
 ## output graph sheet
+<img width="1057" height="1600" alt="image" src="https://github.com/user-attachments/assets/03c8ca6b-0003-4a61-8683-f935252ca4f7" />
 
 ## calculation
+<img width="1402" height="1600" alt="image" src="https://github.com/user-attachments/assets/8ff45647-611b-4813-8c08-404377b542f0" />
 
-## result
+
