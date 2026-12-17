@@ -6,11 +6,6 @@
 <img width="650" height="663" alt="image" src="https://github.com/user-attachments/assets/5e89de63-4582-432b-a0b4-96ba5912751c" />
 <img width="598" height="166" alt="image" src="https://github.com/user-attachments/assets/ef02174e-7587-497f-a06e-c379b0563eec" />
 
-
-## Kicad circuit diagram
-
-## PCB layout view
-
 ## PCB 3D view
+<img width="1031" height="1600" alt="image" src="https://github.com/user-attachments/assets/60a1eef7-7385-4d34-989d-d52964650481" />
 
-## result
